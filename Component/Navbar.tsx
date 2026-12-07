@@ -12,9 +12,8 @@ const Navbar = () => {
             width={24}
             height={24}
           />
+          <p>DevEvent</p>
         </Link>
-
-        <p>DevEvent</p>
 
         <ul>
           <Link href="/">Home</Link>
