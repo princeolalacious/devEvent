@@ -35,6 +35,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           geist.variable,
         )}
       >
+        <Navbar />
+
         <div className="absolute inset-0 top-0 z-[-1]  min-h-screen">
           <LightRays
             raysOrigin="top-center-offset"
@@ -52,7 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             className="custom-rays"
           />
         </div>
-        <Navbar />
+
         <main>{children}</main>
       </body>
     </html>
